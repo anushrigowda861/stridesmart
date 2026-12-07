@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="StrideSpark is a smart heated winter boot concept for everyday Canadian winters. Explore the boot lineup and preview the app.">
+  <meta name="theme-color" content="#101b26">
+  <title>StrideSpark | Smart heated winter boots</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="announcement">
+    <div class="snow" aria-hidden="true"></div>
+    <p>Warm wishes this Christmas <a href="#collection" data-lineup-preview>See the lineup <span aria-hidden="true">↗</span></a></p>
+  </div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true"><img src="./assets/stridespark-logo.webp" width="1024" height="1024" alt=""></span>StrideSpark</a>
+      <nav aria-label="Main navigation"><a href="#collection">Boots</a><a href="#design">Design</a><a href="#app">App demo</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture><img src="./assets/hero.webp" width="1536" height="1024" alt="StrideSpark concept boot on a snowy mountain trail" fetchpriority="high"></picture>
+      <div class="snow hero-snow" aria-hidden="true"></div>
+      <div class="shell hero-content">
+        <p class="eyebrow">Smart heated winter boots</p>
+        <h1 id="hero-title">Walk warm.<br>Walk smart.</h1>
+        <p class="hero-description">Adjustable warmth for the coldest part of your commute. Explore the StrideSpark boot and app concept for Canadian winters.</p>
+        <div class="actions"><a class="button primary" href="#collection" data-lineup-preview>See the lineup <span aria-hidden="true">↗</span></a><a class="button outline" href="#app">See the app demo</a></div>
+      </div>
+    </section>
+    <section class="section lineup" id="collection" aria-labelledby="collection-title">
+      <div class="snow" aria-hidden="true"></div>
+      <div class="shell lineup-content">
+        <div class="lineup-intro">
+          <p class="eyebrow">StrideSpark concept lineup</p>
+          <h2 id="collection-title" tabindex="-1">Find your winter boot.</h2>
+          <p>Four heated boot concepts for city commutes, snowy days, and winter trails.</p>
+          <a class="button outline" href="#insole">See inside the heated insole <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="section-heading">
+          <div class="filters" role="group" aria-label="Filter boot styles" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="city" aria-pressed="false">City</button><button type="button" data-filter="snow" aria-pressed="false">Snow</button><button type="button" data-filter="trail" aria-pressed="false">Trail</button>
+          </div>
+          <button type="button" class="button outline" id="open-demo-bag" hidden>Demo bag (0)</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="products">
+          <article data-category="city" data-colour="Espresso" data-upper="Leather" data-closure="Slip-on with elastic side panels" data-sole="Sculpted winter sole">
+            <img src="./assets/chelsea.webp" width="768" height="512" loading="lazy" alt="Espresso leather Chelsea winter boot concept">
+            <div class="card-copy"><p class="eyebrow">City</p><h3>City Chelsea</h3><p>A sleek leather slip-on for winter commutes and everyday wear.</p><button type="button" class="text-link" data-preview hidden>Buy options <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article data-category="snow" data-colour="Ivory" data-upper="Quilted textile with plush collar" data-closure="Lace-up" data-sole="Deep-tread snow sole">
+            <img src="./assets/alpine.webp" width="768" height="512" loading="lazy" alt="Ivory quilted snow boot concept with a plush collar">
+            <div class="card-copy"><p class="eyebrow">Snow</p><h3>Alpine Luxe</h3><p>A quilted snow boot with a plush collar and a substantial winter sole.</p><button type="button" class="text-link" data-preview hidden>Buy options <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article data-category="city" data-colour="Cognac" data-upper="Leather with padded collar" data-closure="Lace-up" data-sole="Streamlined winter sole">
+            <img src="./assets/metro.webp" width="768" height="512" loading="lazy" alt="Cognac leather lace-up boot concept with a padded cuff">
+            <div class="card-copy"><p class="eyebrow">City</p><h3>Metro Insulated</h3><p>A refined lace-up with a padded collar for everyday winter outings.</p><button type="button" class="text-link" data-preview hidden>Buy options <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article data-category="trail" data-colour="Charcoal" data-upper="Matte nubuck" data-closure="Lace-up with metal hooks" data-sole="Deep-lug winter sole">
+            <img src="./assets/summit.webp" width="768" height="512" loading="lazy" alt="Charcoal winter hiking boot concept with a deep-lug sole">
+            <div class="card-copy"><p class="eyebrow">Trail</p><h3>Summit Pro</h3><p>A rugged high-top with a deep-lug sole and brushed-metal lace hooks.</p><button type="button" class="text-link" data-preview hidden>Buy options <span aria-hidden="true">↗</span></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section insole-section" id="insole" aria-labelledby="insole-title">
+      <div class="shell split">
+        <div>
+          <p class="eyebrow">Inside the boot</p>
+          <h2 id="insole-title">How the heated insole is built.</h2>
+          <dl class="features">
+            <div><dt>Soft lining</dt><dd>A textile layer sits closest to the foot.</dd></div>
+            <div><dt>Forefoot heater</dt><dd>A flexible heating layer concentrates warmth under the toes.</dd></div>
+            <div><dt>EVA cushioning</dt><dd>A foam layer cushions each step.</dd></div>
+            <div><dt>Insulating base</dt><dd>A protective layer helps limit downward heat loss.</dd></div>
+          </dl>
+        </div>
+        <figure class="insole-diagram">
+          <img src="./assets/heated-insole.webp" width="960" height="540" alt="Exploded insole diagram showing the lining, forefoot heater, cushion and insulating base." loading="lazy">
+          <figcaption>Proposed layer arrangement</figcaption>
+        </figure>
+      </div>
+      <div class="shell boot-callouts">
+        <h3>Summit Pro feature map</h3>
+        <figure class="boot-map">
+          <div class="boot-map-photo">
+            <img src="./assets/summit.webp" width="768" height="512" alt="Summit Pro concept boot with four markers for the cuff battery, heat button, heated insole, and winter sole." loading="lazy">
+            <span class="boot-pin pin-battery" aria-hidden="true">1</span>
+            <span class="boot-pin pin-button" aria-hidden="true">2</span>
+            <span class="boot-pin pin-insole" aria-hidden="true">3</span>
+            <span class="boot-pin pin-sole" aria-hidden="true">4</span>
+          </div>
+          <ol class="boot-map-labels">
+            <li><strong>Removable cuff battery</strong><span>Proposed near the cuff for access and wired charging.</span></li>
+            <li><strong>On-boot heat button</strong><span>Quick heat adjustment when your phone is in your pocket.</span></li>
+            <li><strong>Heated insole</strong><span>A flexible heating layer under the forefoot, with EVA cushioning beneath it.</span></li>
+            <li><strong>Deep-lug winter sole</strong><span>A pronounced tread pattern designed for winter terrain.</span></li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+    <section class="design section" id="design" aria-labelledby="design-title">
+      <div class="shell split">
+        <img class="commute" src="./assets/commute.webp" width="1100" height="734" loading="lazy" alt="Commuter waiting near a snow-covered Toronto bus stop">
+        <div>
+          <p class="eyebrow">The boot design</p>
+          <h2 id="design-title">Built for the winter commute.</h2>
+          <p class="intro">Turn up the warmth while you wait for the bus, then lower it when you step inside.</p>
+          <details><summary>Design details</summary><p>The boot concept combines targeted heating, an insulated upper, and EVA cushioning. A wireless charging mat and power generated while walking are being explored.</p></details>
+        </div>
+      </div>
+      <dl class="shell design-features" aria-label="Proposed boot features">
+        <div>
+          <dt><span class="design-feature-icon phone-icon" aria-hidden="true"></span>Bluetooth control</dt>
+          <dd>Pair the boots with your phone and adjust each boot separately in the <a href="#app">StrideSpark app concept</a>.</dd>
+        </div>
+        <div>
+          <dt><span class="design-feature-icon battery-icon" aria-hidden="true"></span>Rechargeable battery</dt>
+          <dd>Check how much charge each boot has in the app. Remove the cuff battery when it’s time to recharge it by cable.</dd>
+        </div>
+        <div>
+          <dt><span class="design-feature-icon heat-icon" aria-hidden="true"></span>Adjustable heat</dt>
+          <dd>Warmth is concentrated near your toes. Use the proposed boot button to turn the heat up outdoors or lower it when you step inside.</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="app-section section" id="app" aria-labelledby="app-title">
+      <div class="shell split app-layout">
+        <div>
+          <p class="eyebrow">StrideSpark app concept</p>
+          <h2 id="app-title">Control the heat from your phone.</h2>
+          <p class="intro">The StrideSpark concept uses Bluetooth to connect both boots to your phone.</p>
+          <dl class="features app-features">
+            <div><dt>Pair over Bluetooth</dt><dd>See when each boot is connected in the app.</dd></div>
+            <div><dt>Set each boot’s temperature</dt><dd>Adjust the left and right boots independently as you move between the cold outdoors and warmer spaces.</dd></div>
+            <div><dt>Check both battery levels</dt><dd>See how much charge each boot has before you head out.</dd></div>
+          </dl>
+          <p class="app-note">Concept app preview with sample readings.</p>
+          <a class="button outline" href="./assets/app-dashboard.webp" target="_blank" rel="noopener">Open full app preview <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure><img src="./assets/app-dashboard.webp" width="567" height="955" loading="lazy" alt="StrideSpark app screenshot showing separate heat settings and battery levels for each boot."><figcaption>App dashboard preview</figcaption></figure>
+      </div>
+    </section>
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="shell">
+        <h2 id="testimonials-title">Warmth for different winter routines.</h2>
+        <p class="intro">Illustrative testimonials from fictional personas.</p>
+        <div class="testimonial-grid">
+          <figure>
+            <blockquote>“I’d turn the heat up at the bus stop and dial it back as soon as I get on.”</blockquote>
+            <figcaption>Daily commuter</figcaption>
+          </figure>
+          <figure>
+            <blockquote>“I’d want to check both battery levels before heading out for an early shift.”</blockquote>
+            <figcaption>Outdoor worker</figcaption>
+          </figure>
+          <figure>
+            <blockquote>“On a snowy walk, I’d rather tap a button on the boot than take off my gloves to use my phone.”</blockquote>
+            <figcaption>Weekend walker</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="shell insole-testimonials">
+        <h3>What people would look for in a heated insole</h3>
+        <p class="intro">Fictional examples for the StrideSpark concept.</p>
+        <div class="testimonial-grid">
+          <figure><blockquote>“I’d look for warmth under my toes during a long wait outside.”</blockquote><figcaption>Transit commuter</figcaption></figure>
+          <figure><blockquote>“I’d like to choose an arch profile when I pick my boots.”</blockquote><figcaption>Everyday winter walker</figcaption></figure>
+          <figure><blockquote>“I’d want enough cushioning for a long day on my feet.”</blockquote><figcaption>Outdoor worker</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="section shell faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Common questions</h2>
+      <details><summary>Can I buy the boots?</summary><p>StrideSpark is a product concept. Use Buy options to try size selection and the demo bag. The boots are a concept and orders are unavailable.</p></details>
+      <details><summary>How would I charge the boots?</summary><p>The proposed design uses a removable battery with a wired charging connection.</p></details>
+      <details><summary>Where does the boot heat?</summary><p>The proposed heating layer sits under the forefoot, near the toes.</p></details>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><a class="footer-logo" href="#top" aria-label="StrideSpark, back to top"><img src="./assets/stridespark-logo.webp" width="1024" height="1024" loading="lazy" alt="StrideSpark"></a><span>Smart heated footwear concept</span><a href="#top">Back to top ↑</a></div></footer>
+  <dialog class="lineup-preview" id="lineup-preview" aria-labelledby="lineup-preview-title">
+    <div class="lineup-preview-inner">
+      <h2 class="sr-only" id="lineup-preview-title">Heated insole and boot preview</h2>
+      <video width="960" height="540" muted playsinline preload="metadata" poster="./assets/heated-insole.webp" aria-label="Silent animation of four heated insole layers coming together">
+        <source src="./assets/heated-insole-3s.mp4" type="video/mp4">
+      </video>
+      <div class="lineup-boot-shot" hidden>
+        <img src="./assets/summit.webp" width="768" height="512" alt="Summit Pro heated winter boot concept">
+      </div>
+      <button type="button" class="button outline" autofocus>Skip to lineup <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+  <dialog id="product-dialog" aria-labelledby="preview-title">
+    <div class="dialog-inner">
+      <form method="dialog"><button class="close" aria-label="Close product preview" autofocus>×</button></form>
+      <img id="preview-image" width="768" height="512" alt="">
+      <div class="dialog-copy">
+        <p class="eyebrow">Boot concept</p>
+        <h2 id="preview-title"></h2>
+        <p id="preview-description"></p>
+        <details class="boot-specs">
+          <summary>Concept specifications</summary>
+          <dl>
+            <div><dt>Colour</dt><dd data-spec="colour"></dd></div>
+            <div><dt>Upper</dt><dd data-spec="upper"></dd></div>
+            <div><dt>Closure</dt><dd data-spec="closure"></dd></div>
+            <div><dt>Outsole</dt><dd data-spec="sole"></dd></div>
+            <div><dt>Heating</dt><dd>Adjustable forefoot warmth</dd></div>
+            <div><dt>Controls</dt><dd>On-boot button and Bluetooth app concept</dd></div>
+            <div><dt>Battery</dt><dd>Removable for wired charging</dd></div>
+          </dl>
+        </details>
+        <form id="buy-options" aria-describedby="shop-demo-note">
+          <div class="buy-fields">
+            <label>Sample size
+              <select name="size" required>
+                <option value="">Choose a size</option>
+                <optgroup label="US Women’s">
+                <option value="US Women’s 5">5</option>
+                <option value="US Women’s 6">6</option>
+                <option value="US Women’s 7">7</option>
+                <option value="US Women’s 8">8</option>
+                <option value="US Women’s 9">9</option>
+                <option value="US Women’s 10">10</option>
+                <option value="US Women’s 11">11</option>
+                </optgroup>
+                <optgroup label="US Men’s">
+                <option value="US Men’s 6">6</option>
+                <option value="US Men’s 7">7</option>
+                <option value="US Men’s 8">8</option>
+                <option value="US Men’s 9">9</option>
+                <option value="US Men’s 10">10</option>
+                <option value="US Men’s 11">11</option>
+                <option value="US Men’s 12">12</option>
+                <option value="US Men’s 13">13</option>
+                </optgroup>
+              </select>
+            </label>
+            <label>Quantity <input name="quantity" type="number" min="1" max="10" value="1" required></label>
+          </div>
+          <fieldset class="arch-options" aria-describedby="arch-choice-note">
+            <legend>Insole arch profile</legend>
+            <div class="arch-grid">
+              <label><input type="radio" name="arch" value="Low arch" required> Low</label>
+              <label><input type="radio" name="arch" value="Medium arch"> Medium</label>
+              <label><input type="radio" name="arch" value="High arch"> High</label>
+            </div>
+            <label class="custom-fit"><input type="radio" name="arch" value="Custom fitting concept"> <span>Custom fitting concept<small>Preview an individually fitted option.</small></span></label>
+            <p id="arch-choice-note">Sample fitting choices for the heated insole concept.</p>
+            <details><summary>What do these options mean?</summary><p>Low, Medium and High represent different arch contours. The custom fitting option represents an individually shaped insole.</p></details>
+          </fieldset>
+          <p id="shop-demo-note">Shopping demo. Orders and payments are unavailable.</p>
+          <button type="submit" class="button primary">Add to demo bag</button>
+          <p id="buy-feedback" role="status"></p>
+          <button type="button" class="text-link" id="view-demo-bag" hidden>View demo bag <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="demo-bag" aria-labelledby="demo-bag-title">
+    <div class="dialog-inner dialog-copy">
+      <form method="dialog"><button class="close" aria-label="Close demo bag" autofocus>×</button></form>
+      <h2 id="demo-bag-title">Demo bag</h2>
+      <p id="bag-summary" role="status" tabindex="-1">Your demo bag is empty.</p>
+      <ul id="bag-items"></ul>
+      <form method="dialog"><button class="button primary">Continue browsing</button></form>
+    </div>
+  </dialog>
+</body>
+</html>
